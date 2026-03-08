@@ -1,0 +1,20 @@
+# Google OAuth credentials
+credentials.json
+token.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Environment
+.env
+venv/
+.venv/
+
+# Temp files
+*.tmp
+temp/
